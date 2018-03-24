@@ -23,9 +23,19 @@ If you have trouble setting up your laptop, please let us know via creating an [
   * [Pandas DataFrames](http://swcarpentry.github.io/python-novice-gapminder/08-data-frames/)<br>
   * [Plotting basics](http://swcarpentry.github.io/python-novice-gapminder/09-plotting/)<br>
 
-## Day 2: learn how to learn + exercise time
 
-## Day 3: consolidate your knowledge + programming in teams
+## Day 2: learn how to learn + exercise time + the version control system GIT
+
+09:00 - 10:00 > recap of yesterday + how to learn by yourself
+
+10:00 - 12:00 > problems to solve + programming time
+
+14:00 - 17:00 > [version control with GIT](http://swcarpentry.github.io/git-novice/)
+
+17:00 - 18:00 > programming time
+
+
+## Day 3: project day -- consolidate your knowledge + programming in teams
 
 09:00 - 09:30 > project day: the task to solve
 
@@ -38,6 +48,6 @@ If you have trouble setting up your laptop, please let us know via creating an [
 
 14:00 - 16:00 > [python testing and continuous integration](http://katyhuff.github.io/python-testing/)
 
-16:00 - 17:00 > [git](http://swcarpentry.github.io/git-novice/) & GitHub -- why and a demo for how to...
+16:00 - 17:00 > GIT & GitHub -- why and a demo for how to...
 
 17:00 - 18:00 > wrap up, feedback, shutdown
