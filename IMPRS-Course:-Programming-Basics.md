@@ -1,0 +1,32 @@
+Welcome to the IMPRS Programming Basics Wiki! Here you will find all you need for this 3 day course.
+
+# Important -- read this!
+
+Before the course starts, please be sure to follow all steps listed in the [course preparation page](https://github.com/juglab/IMPRS-programming-course/wiki/Course-preparations). This will ensure that the computer you bring will allow you to follow the course right away.
+If you have trouble setting up your laptop, please let us know via creating an [issue](https://github.com/juglab/IMPRS-programming-course/issues) describing the trouble you experience. We will be notified and try to help ASAP! Additionally we encourage you to also help each other -- online or in real life!
+
+# Course Schedule
+
+## Day 1: basics of programming (in python) + exercise time
+09:00 - 12:00 > [python basics: part 1](http://swcarpentry.github.io/python-novice-inflammation/)
+12:00 - 14:00 > _lunch break_
+14:00 - 16:00 > [python basics: part 2](http://swcarpentry.github.io/python-novice-inflammation/)
+16:00 - 16:30 > _break_
+16:30 - 18:00 > data handling and data plotting
+    [using libraries](http://swcarpentry.github.io/python-novice-gapminder/06-libraries/)
+    [Reading Tabular Data into DataFrames](http://swcarpentry.github.io/python-novice-gapminder/07-reading-tabular/)
+    [Pandas DataFrames](http://swcarpentry.github.io/python-novice-gapminder/08-data-frames/)
+    [Plotting basics](http://swcarpentry.github.io/python-novice-gapminder/09-plotting/)
+
+## Day 2: learn how to learn + exercise time
+
+## Day 3: consolidate your knowledge + programming in teams
+09:00 - 09:30 > project day: the task to solve
+09:30 - 12:00 > figure it out, get it done!
+    Who to ask for help?
+    [Google](http://www.google.com)
+    [Stack Overflow](http://www.stackoverflow.com)
+12:00 - 14:00 > _lunch break_
+14:00 - 16:00 > [python testing and continuous integration](http://katyhuff.github.io/python-testing/)
+16:00 - 17:00 > [git](http://swcarpentry.github.io/git-novice/) & GitHub -- why and a demo for how to...
+17:00 - 18:00 > wrap up, feedback, shutdown
