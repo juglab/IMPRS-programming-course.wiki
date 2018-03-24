@@ -14,19 +14,19 @@ If you have trouble setting up your laptop, please let us know via creating an [
 14:00 - 16:00 > [python basics: part 2](http://swcarpentry.github.io/python-novice-inflammation/)<br>
 16:00 - 16:30 > _break_<br>
 16:30 - 18:00 > data handling and data plotting<br>
-    [using libraries](http://swcarpentry.github.io/python-novice-gapminder/06-libraries/)<br>
-    [Reading Tabular Data into DataFrames](http://swcarpentry.github.io/python-novice-gapminder/07-reading-tabular/)<br>
-    [Pandas DataFrames](http://swcarpentry.github.io/python-novice-gapminder/08-data-frames/)<br>
-    [Plotting basics](http://swcarpentry.github.io/python-novice-gapminder/09-plotting/)<br>
+  * [using libraries](http://swcarpentry.github.io/python-novice-gapminder/06-libraries/)<br>
+  * [Reading Tabular Data into DataFrames](http://swcarpentry.github.io/python-novice-gapminder/07-reading-tabular/)<br>
+  * [Pandas DataFrames](http://swcarpentry.github.io/python-novice-gapminder/08-data-frames/)<br>
+  * [Plotting basics](http://swcarpentry.github.io/python-novice-gapminder/09-plotting/)<br>
 
 ## Day 2: learn how to learn + exercise time
 
 ## Day 3: consolidate your knowledge + programming in teams
 09:00 - 09:30 > project day: the task to solve<br>
 09:30 - 12:00 > figure it out, get it done!<br>
-    Who to ask for help?<br>
-    [Google](http://www.google.com)<br>
-    [Stack Overflow](http://www.stackoverflow.com)<br>
+  * Who to ask for help?<br>
+  * [Google](http://www.google.com)<br>
+  * [Stack Overflow](http://www.stackoverflow.com)<br>
 12:00 - 14:00 > _lunch break_<br>
 14:00 - 16:00 > [python testing and continuous integration](http://katyhuff.github.io/python-testing/)<br>
 16:00 - 17:00 > [git](http://swcarpentry.github.io/git-novice/) & GitHub -- why and a demo for how to...<br>
