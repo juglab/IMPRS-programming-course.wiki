@@ -48,6 +48,6 @@ If you have trouble setting up your laptop, please let us know via creating an [
 
 14:00 - 16:00 > [python testing and continuous integration](http://katyhuff.github.io/python-testing/)
 
-16:00 - 17:00 > GIT & GitHub -- why and a demo for how to...
+16:00 - 17:00 > GIT & GitHub -- a demo for how we use it and why
 
 17:00 - 18:00 > wrap up, feedback, shutdown
