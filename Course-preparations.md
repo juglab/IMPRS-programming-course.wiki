@@ -7,10 +7,10 @@ Please follow the instructions on [conda.io](https://conda.io/docs/user-guide/in
 Then create a conda environment called 'imprs' by issuing the following command:<br>
 ```conda create --name imprs python=3.5```
 
-After you created this environment you have to activate it via:
+After you created this environment you have to activate it via:<br>
 ```source activate imprs```
 
-In order to install all tools and modules we need for this course, we also need to:
+In order to install all tools and modules we need for this course, we also need to:<br>
 ```pip install jupyter numpy scipy matplotlib pandas```
 
 ## Create a GitHub account (if you do not have one yet)
