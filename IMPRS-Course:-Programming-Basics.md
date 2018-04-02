@@ -22,6 +22,7 @@ If you have trouble setting up your laptop, please let us know via creating an [
 16:30 - 18:00 > data handling and data plotting<br>
   * [using libraries](http://swcarpentry.github.io/python-novice-gapminder/06-libraries/)<br>
   * [Reading Tabular Data into DataFrames](http://swcarpentry.github.io/python-novice-gapminder/07-reading-tabular/)<br>
+    - needs this [dataset](http://swcarpentry.github.io/python-novice-gapminder/files/python-novice-gapminder-data.zip)
   * [Pandas DataFrames](http://swcarpentry.github.io/python-novice-gapminder/08-data-frames/)<br>
   * [Plotting basics](http://swcarpentry.github.io/python-novice-gapminder/09-plotting/)<br>
 
