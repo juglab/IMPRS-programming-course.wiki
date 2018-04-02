@@ -11,7 +11,7 @@ If you have trouble setting up your laptop, please let us know via creating an [
 
 09:00 - 12:00 > [python basics: part 1](http://swcarpentry.github.io/python-novice-inflammation/)
 
-Please download [data](http://swcarpentry.github.io/python-novice-inflammation/data/python-novice-inflammation-data.zip) and [code](http://swcarpentry.github.io/python-novice-inflammation/code/python-novice-inflammation-code.zip) for the python basics module, unzip, and copy the two folders to your exercise folder for today.
+ - Please download [data](http://swcarpentry.github.io/python-novice-inflammation/data/python-novice-inflammation-data.zip) and [code](http://swcarpentry.github.io/python-novice-inflammation/code/python-novice-inflammation-code.zip) for the python basics module, unzip, and copy the two folders to your exercise folder for today.
 
 12:00 - 14:00 > _lunch break_
 
