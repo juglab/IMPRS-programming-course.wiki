@@ -30,6 +30,9 @@ If you have trouble setting up your laptop, please let us know via creating an [
 ## Day 2: learn how to learn + exercise time + the version control system GIT
 
 09:00 - 10:00 > recap of yesterday + how to learn by yourself
+  * Who to ask for help?<br>
+    - [Google](http://www.google.com)<br>
+    - [Stack Overflow](http://www.stackoverflow.com)
 
 10:00 - 12:00 > problems to solve + programming time
 
@@ -44,13 +47,13 @@ If you have trouble setting up your laptop, please let us know via creating an [
 
 09:30 - 12:00 > figure it out, get it done!<br>
   * Who to ask for help?<br>
-  * [Google](http://www.google.com)<br>
-  * [Stack Overflow](http://www.stackoverflow.com)
+    - [Google](http://www.google.com)<br>
+    - [Stack Overflow](http://www.stackoverflow.com)
 
 12:00 - 14:00 > _lunch break_
 
 14:00 - 16:00 > [python testing and continuous integration](http://katyhuff.github.io/python-testing/)
 
-16:00 - 17:00 > GIT & GitHub -- a demo for how we use it and why
+16:00 - 17:00 > GIT & GitHub -- how to use it and why
 
 17:00 - 18:00 > wrap up, feedback, shutdown
