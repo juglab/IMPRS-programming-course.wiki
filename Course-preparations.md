@@ -9,6 +9,8 @@ Then create a conda environment called 'imprs' by issuing the following command:
 
 After you created this environment you have to activate it via:<br>
 ```source activate imprs```
+_Note:_ if you are a Windows user, try this instead:
+```conda activate impress```
 
 In order to install all tools and modules we need for this course, we also need to:<br>
 ```pip install jupyter numpy scipy matplotlib pandas```
